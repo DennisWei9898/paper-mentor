@@ -6,7 +6,8 @@ All notable changes to this project are documented here.
 
 ### Added
 - Initial release.
-- `lin-prof-mentor` skill: 4-phase mentor flow (research direction → literature → writing → scoring).
+- `paper-mentor` skill: universal 4-phase mentor flow (research direction → literature → writing → scoring) with profile system.
+- `lin-chem-eng` profile (v0.1 default): modeled after Prof. Chieh-Ting Lin (NCHU), tuned for chemistry / chemical engineering / materials science.
 - `chem-paper-search` skill: Semantic Scholar + WebSearch paper discovery.
 - `chem-nlm-helper` skill: NotebookLM CLI + MCP integration.
 - Cross-platform installers (`INSTALL.sh` for macOS/Linux, `INSTALL.ps1` for Windows).

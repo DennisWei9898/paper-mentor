@@ -5,12 +5,12 @@ Audit a draft against the profile's writing rules. Output: marked draft + fix pr
 
 ## What rules apply
 
-The validation rules come from the **loaded profile**. For `lin-chem-eng`:
+The validation rules come from the **loaded profile**. For `chieh-ting-lin`:
 
-- 9 writing DNA rules (in `profiles/lin-chem-eng/style-guide/voice.md`)
-- 5-layer style decomposition (in `profiles/lin-chem-eng/style-guide/voice.md`)
-- Anti-AI blacklist (in `profiles/lin-chem-eng/style-guide/anti-ai.md`)
-- Transition density rules (in `profiles/lin-chem-eng/style-guide/transitions.md`)
+- 9 writing DNA rules (in `profiles/chieh-ting-lin/style-guide/voice.md`)
+- 5-layer style decomposition (in `profiles/chieh-ting-lin/style-guide/voice.md`)
+- Anti-AI blacklist (in `profiles/chieh-ting-lin/style-guide/anti-ai.md`)
+- Transition density rules (in `profiles/chieh-ting-lin/style-guide/transitions.md`)
 
 For other profiles, use whatever is in their `style-guide/` folder. If no profile is loaded (generic mode), use `shared/generic-rules.md`.
 
@@ -21,7 +21,7 @@ For each paragraph, check in order:
 ### Step 1: Structural audit (Layer 1 — section skeleton)
 
 Does the paragraph follow the profile's section formula?
-- For `lin-chem-eng` Results paragraphs: 4-step diamond (problem → data → mechanism → significance)
+- For `chieh-ting-lin` Results paragraphs: 4-step diamond (problem → data → mechanism → significance)
 - For Introduction: known vs unknown gap → "Here, we report" → method summary
 
 Mark with: `[Layer 1: ✅ / ⚠️ structure incomplete / ❌ wrong formula]`
@@ -29,21 +29,21 @@ Mark with: `[Layer 1: ✅ / ⚠️ structure incomplete / ❌ wrong formula]`
 ### Step 2: Logical flow audit (Layer 2 — argument logic)
 
 Does the argument flow match the profile's pattern?
-- For `lin-chem-eng`: experimental evidence → finer evidence → DFT confirms (not motivates)
+- For `chieh-ting-lin`: experimental evidence → finer evidence → DFT confirms (not motivates)
 
 Mark with: `[Layer 2: ✅ / ⚠️ flow off / ❌ logic broken]`
 
 ### Step 3: Sentence-level audit (Layer 3 — syntax preferences)
 
 Does it use the profile's high-frequency phrases naturally?
-- For `lin-chem-eng`: "We attribute X to Y" / "from A to B" / "in qualified agreement with"
+- For `chieh-ting-lin`: "We attribute X to Y" / "from A to B" / "in qualified agreement with"
 
 Note any sentences that **should** use these patterns but do not.
 
 ### Step 4: Theory-anchor audit (Layer 4)
 
 Does the paragraph cite the field's standard theoretical anchors when discussing mechanism?
-- For `lin-chem-eng` mechanism schematics: must reference Goldschmidt / Lewis base / Ostwald / La Mer / Williamson-Hall etc.
+- For `chieh-ting-lin` mechanism schematics: must reference Goldschmidt / Lewis base / Ostwald / La Mer / Williamson-Hall etc.
 
 Flag missing anchors.
 
@@ -58,7 +58,7 @@ Search for blacklisted patterns:
 
 Mark each instance with line number.
 
-### Step 6: 9 DNA rules audit (lin-chem-eng specific)
+### Step 6: 9 DNA rules audit (chieh-ting-lin specific)
 
 Run through each of the 9 rules in `voice.md`:
 1. ✅ / ⚠️ Diamond paragraph (problem/data/mechanism/significance)

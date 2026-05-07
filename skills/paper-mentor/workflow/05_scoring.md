@@ -11,7 +11,7 @@ Give the student a quantitative read on their paper after validation has been ru
 
 The rubric lives in the loaded profile: `profiles/<name>/scoring/rubric.md`.
 
-For `lin-chem-eng` (the v0.1 default), the rubric is:
+For `chieh-ting-lin` (the v0.1 default), the rubric is:
 
 | # | Dimension | Weight | Source standard |
 |---|-----------|--------|-----------------|

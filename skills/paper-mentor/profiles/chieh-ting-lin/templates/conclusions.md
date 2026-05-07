@@ -1,4 +1,4 @@
-# Conclusions Template — lin-chem-eng
+# Conclusions Template — chieh-ting-lin
 
 Lin's conclusions are short (4-5 sentences) and follow a strict pattern. No bullets. No "in conclusion" opener.
 

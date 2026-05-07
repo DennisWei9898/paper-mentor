@@ -4,7 +4,7 @@
 
 A **convention-based** profile for empirical social science writing. Not modeled after a specific advisor — instead calibrated against published genre conventions (APA 7, top journals like *American Journal of Sociology*, *American Political Science Review*, *Quarterly Journal of Economics*, *Psychological Science*).
 
-> ⚠️ **Calibration honesty**: Unlike `lin-chem-eng` which is anchored to 4 actual papers, this profile is anchored to **field conventions**. It is useful but less precise. Contributions of source-paper-anchored profiles welcome via PR.
+> ⚠️ **Calibration honesty**: Unlike `chieh-ting-lin` which is anchored to 4 actual papers, this profile is anchored to **field conventions**. It is useful but less precise. Contributions of source-paper-anchored profiles welcome via PR.
 
 ## Field coverage
 
@@ -30,7 +30,7 @@ Empirical social science writing is **claim-and-evidence with explicit limitatio
 
 ## How this differs from chem-eng
 
-| Aspect | `lin-chem-eng` | `social-science-default` |
+| Aspect | `chieh-ting-lin` | `social-science-default` |
 |--------|---------------|--------------------------|
 | Structure | Results 5-block + mechanism schematic | IMRaD (Intro/Methods/Results/Discussion) |
 | Citations | Numerical [21, 22] with narrative gloss | Author-year (Smith, 2020; Jones et al., 2018) |

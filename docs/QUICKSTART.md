@@ -90,7 +90,7 @@ You can type `exit` or just close the conversation any time. Next time, it picks
 You: 我想研究 Sn-Pb perovskite 的 stability，但不知道從哪切
 You: 我是化工系的
 
-Professor: 好，我用 lin-chem-eng 的標準陪你跑。
+Professor: 好，我用 chieh-ting-lin 的標準陪你跑。
            我們從 Phase 1 開始。
 
            Q1: 你想解決的具體現象是什麼？不是 perovskite 那種大方向，

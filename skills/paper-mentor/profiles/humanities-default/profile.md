@@ -31,7 +31,7 @@ Humanities writing is **argument by interpretation**. The author advances a thes
 
 ## How this differs from chem-eng AND social science
 
-| Aspect | `lin-chem-eng` | `social-science-default` | `humanities-default` |
+| Aspect | `chieh-ting-lin` | `social-science-default` | `humanities-default` |
 |--------|---------------|--------------------------|--------------------|
 | Structure | Results 5-block | IMRaD | Thesis-driven essay |
 | Evidence | Cross-characterization | Statistics + ID strategy | Close reading of primary sources |

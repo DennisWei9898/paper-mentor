@@ -1,4 +1,4 @@
-# Profile: lin-chem-eng
+# Profile: chieh-ting-lin
 
 ## Who this is
 
@@ -37,7 +37,7 @@ The signature move: every Results section ends with a **mechanism schematic** th
 ## Files in this profile
 
 ```
-profiles/lin-chem-eng/
+profiles/chieh-ting-lin/
 ├── profile.md                          ← this file
 ├── style-guide/
 │   ├── voice.md                        ← 9 DNA rules + 5 style layers (the core)
@@ -57,7 +57,7 @@ profiles/lin-chem-eng/
 ├── scoring/
 │   └── rubric.md                       ← 100-point, 6-dimension grading
 └── examples/
-    └── lin_paper_excerpts.md           ← annotated excerpts from the 4 papers
+    └── paper_excerpts.md               ← annotated excerpts from the 4 papers
 ```
 
 ## How to load this profile

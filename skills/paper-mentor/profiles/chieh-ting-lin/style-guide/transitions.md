@@ -1,4 +1,4 @@
-# Transition Word Density (lin-chem-eng tuned)
+# Transition Word Density (chieh-ting-lin tuned)
 
 Lin's papers use transitions sparingly. Over-transitioning is a strong AI signal.
 

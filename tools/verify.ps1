@@ -50,8 +50,8 @@ Test-Item "chem-nlm-helper skill installed"   { Test-Path (Join-Path $skillsDir 
 Write-Host ""
 
 Write-Host "Profile:"
-$profileDir = Join-Path $skillsDir "paper-mentor\profiles\lin-chem-eng"
-Test-Item "lin-chem-eng profile present" { Test-Path (Join-Path $profileDir "profile.md") }
+$profileDir = Join-Path $skillsDir "paper-mentor\profiles\chieh-ting-lin"
+Test-Item "chieh-ting-lin profile present" { Test-Path (Join-Path $profileDir "profile.md") }
 Test-Item "voice.md (9 DNA rules)"       { Test-Path (Join-Path $profileDir "style-guide\voice.md") }
 Test-Item "rubric.md (scoring)"          { Test-Path (Join-Path $profileDir "scoring\rubric.md") }
 Write-Host ""

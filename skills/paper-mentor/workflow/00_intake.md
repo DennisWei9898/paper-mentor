@@ -31,7 +31,7 @@ After they pick a stage (or describe the task), ask:
 
 目前 v0.2.0 內建支援 4 個 profile：
 
-🔴 lin-chem-eng（最完整，4 篇林教授論文校準）
+🔴 chieh-ting-lin（最完整，4 篇林教授論文校準）
    化學 / 化工 / 材料 / 應用化學
 
 🟡 social-science-default（領域慣例校準）
@@ -51,7 +51,7 @@ After they pick a stage (or describe the task), ask:
 
 | Student answer (zh/en) | Load profile |
 |---------|------|
-| 化學 / 化工 / 材料 / 應用化學 / chem / chemistry / chemical engineering / materials / materials science / applied chemistry / perovskite / battery / catalysis | `profiles/lin-chem-eng/` |
+| 化學 / 化工 / 材料 / 應用化學 / chem / chemistry / chemical engineering / materials / materials science / applied chemistry / perovskite / battery / catalysis | `profiles/chieh-ting-lin/` |
 | 社會學 / 社會 / 政治 / 心理 (quantitative) / 經濟 / 人類學 / 公共政策 / 公共行政 / sociology / political science / psychology / economics / anthropology / public policy / public administration | `profiles/social-science-default/` |
 | 文學 / 英文 / 比較文學 / 歷史 / 哲學 / 文化研究 / 宗教 / 藝術史 / literature / English / comparative literature / history / philosophy / cultural studies / religious studies / art history | `profiles/humanities-default/` |
 | 資工 / 資訊 / 軟工 / 機器學習 / 系統 / 資安 / 網路 / computer science / software engineering / ML / AI / systems / security / HCI / networking | `profiles/cs-default/` |
@@ -73,8 +73,8 @@ Calibration honesty (mandatory disclosure):
 
 | Profile | Calibration honesty statement |
 |---------|------------------------------|
-| `lin-chem-eng` | 「我用 lin-chem-eng 的標準陪你跑——這是用 4 篇林教授論文校準的最精準版本。」 |
-| `social-science-default` | 「我用 social-science-default 陪你跑——這是用 APA + 主流量化期刊慣例校準的。比 lin-chem-eng 寬鬆一點，但覆蓋你領域的標準寫作。」 |
+| `chieh-ting-lin` | 「我用 chieh-ting-lin 的標準陪你跑——這是用 4 篇林教授論文校準的最精準版本。」 |
+| `social-science-default` | 「我用 social-science-default 陪你跑——這是用 APA + 主流量化期刊慣例校準的。比 chieh-ting-lin 寬鬆一點，但覆蓋你領域的標準寫作。」 |
 | `humanities-default` | 「我用 humanities-default 陪你跑——這是用 Chicago/MLA + 主流人文期刊慣例校準的。論證類論文寫作的標準框架。」 |
 | `cs-default` | 「我用 cs-default 陪你跑——這是用 ACM/IEEE + 主流 ML/系統會議慣例校準的。」 |
 | `generic` | 「我用通用版陪你跑，沒針對你領域微調。歡迎用完後 feedback，幫我們做你領域的 profile。」 |

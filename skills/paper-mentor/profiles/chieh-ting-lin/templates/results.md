@@ -1,4 +1,4 @@
-# Results Template — lin-chem-eng
+# Results Template — chieh-ting-lin
 
 Lin's Results sections follow a strict 5-block structure. Every block has a clear purpose. The mechanism schematic block (Block 4) is the **signature move** — see `mechanism_schematic.md` for that one in detail.
 

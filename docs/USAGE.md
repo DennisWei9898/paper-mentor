@@ -92,7 +92,7 @@ You paste a finished draft. The professor only audits and scores. No drafting.
 
 What happens:
 1. The professor runs each paragraph through the loaded profile's rules:
-   - For lin-chem-eng: 9 DNA rules + 5 style layers
+   - For chieh-ting-lin: 9 DNA rules + 5 style layers
 2. Marks each issue with ✅ / ⚠️ / ❌ at line level
 3. Lists Top 3 fix priorities sorted by (points × ease)
 4. Optionally: 100-point score across 6 dimensions
@@ -179,7 +179,7 @@ The professor loads a "profile" based on your department:
 
 | Profile | Coverage | Status |
 |---------|----------|--------|
-| `lin-chem-eng` | Chemistry, chemical engineering, materials | ✅ v0.1.0 |
+| `chieh-ting-lin` | Chemistry, chemical engineering, materials | ✅ v0.1.0 |
 | `cs-default` | Computer science, software | 🚧 v0.2.0 |
 | `social-science-default` | Social sciences | 🚧 v0.3.0 |
 | `humanities-default` | Humanities | 🚧 v0.3.0 |

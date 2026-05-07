@@ -19,7 +19,7 @@ A **convention-based** profile for computer science writing — broadly covering
 
 ⚠️ **Workable but adjust**:
 - Pure theory (POPL, FOCS) — uses theorem-proof structure not covered here
-- Computational science / scientific computing — borrow from `lin-chem-eng` for materials applications
+- Computational science / scientific computing — borrow from `chieh-ting-lin` for materials applications
 
 ❌ **Other profile better**:
 - Pure math papers (different conventions)
@@ -33,7 +33,7 @@ A signature CS move: **the ablation table** showing which components contribute 
 
 ## How this differs from other profiles
 
-| Aspect | `lin-chem-eng` | `social-science-default` | `humanities-default` | `cs-default` |
+| Aspect | `chieh-ting-lin` | `social-science-default` | `humanities-default` | `cs-default` |
 |--------|---------------|--------------------------|---------------------|--------------|
 | Structure | Results 5-block | IMRaD | Thesis-driven essay | Intro / Related / Method / Experiments / Discussion |
 | Evidence | Cross-characterization | p-values + CI | Close reading | Benchmarks + ablations + baselines |

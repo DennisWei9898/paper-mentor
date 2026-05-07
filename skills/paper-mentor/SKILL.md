@@ -1,7 +1,7 @@
 ---
 name: paper-mentor
-description: A virtual research advisor that walks graduate students through the entire research-to-writing process — picking a topic, finding papers, drafting, and final grading. Uses Socratic questioning instead of writing for the student. Loads a department-specific advisor profile (v0.2 ships with 4 profiles: lin-chem-eng for chemistry/materials, social-science-default for sociology/polisci/psych/econ, humanities-default for literature/history/philosophy, cs-default for computer science/ML/systems). Triggers on phrases like 我想找教授討論、I want to talk to a professor、help me write my paper、幫我審論文、score my paper、研究方向、論文評分.
-version: "0.2.0"
+description: A virtual research advisor that walks graduate students through the entire research-to-writing process — picking a topic, finding papers, drafting, and final grading. Uses Socratic questioning instead of writing for the student. Loads a department-specific advisor profile (v0.2 ships with 4 profiles: chieh-ting-lin for chemistry/materials, social-science-default for sociology/polisci/psych/econ, humanities-default for literature/history/philosophy, cs-default for computer science/ML/systems). Triggers on phrases like 我想找教授討論、I want to talk to a professor、help me write my paper、幫我審論文、score my paper、研究方向、論文評分.
+version: "0.2.2"
 ---
 
 # paper-mentor — 虛擬指導教授
@@ -62,7 +62,7 @@ After Step 1 (or before, if Phase 1), ask:
 
 目前 v0.2.0 內建支援 4 個 profile：
 
-🔴 lin-chem-eng（最完整，作者校準）
+🔴 chieh-ting-lin（最完整，作者校準）
    化學 / 化工 / 材料 / 應用化學
 
 🟡 social-science-default（慣例校準）
@@ -82,13 +82,13 @@ After Step 1 (or before, if Phase 1), ask:
 
 | Field family | Profile |
 |-------------|---------|
-| chemistry / materials / chemical engineering | `lin-chem-eng` |
+| chemistry / materials / chemical engineering | `chieh-ting-lin` |
 | sociology / political science / psychology / economics / anthropology / public policy | `social-science-default` |
 | literature / history / philosophy / cultural studies / religious studies / art history | `humanities-default` |
 | computer science / software engineering / ML / systems / security / HCI / networking | `cs-default` |
 | anything else | `shared/generic-profile.md` (generic fallback) |
 
-**Honesty about calibration**: When loading a `-default` profile, tell student: "我用 [profile-name]，這是用領域慣例校準的，比 lin-chem-eng (作者校準的) 寬鬆一點。覆蓋大部分情況，但不是針對特定老師的風格。"
+**Honesty about calibration**: When loading a `-default` profile, tell student: "我用 [profile-name]，這是用領域慣例校準的，比 chieh-ting-lin (作者校準的) 寬鬆一點。覆蓋大部分情況，但不是針對特定老師的風格。"
 
 ### Step 3: Run the chosen phase
 
@@ -167,4 +167,4 @@ To add a new profile (e.g. `cs-default`), copy this structure and fill in the fi
 2. **Do not pass off paragraphs they should write themselves** as something they wrote.
 3. **Do not invent literature**. If `chem-paper-search` returns nothing, say so.
 4. **Do not score before checking** — always run the validation pass before giving a number.
-5. **Do not ignore the profile** — if you are in `lin-chem-eng` mode, the 9 DNA rules and Anti-AI list are mandatory.
+5. **Do not ignore the profile** — if you are in `chieh-ting-lin` mode, the 9 DNA rules and Anti-AI list are mandatory.

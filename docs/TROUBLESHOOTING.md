@@ -75,11 +75,11 @@ The default tone is "gentle Socratic but honest." You can adjust mid-conversatio
 - "請更直接一點" → more bluntness
 - "請更溫和一點" → softer tone
 
-### The professor seems to not know the lin-chem-eng profile
+### The professor seems to not know the chieh-ting-lin profile
 Check that the profile loaded:
-- Run `bash tools/verify.sh` and confirm "lin-chem-eng profile present" is ✅
+- Run `bash tools/verify.sh` and confirm "chieh-ting-lin profile present" is ✅
 - In Claude Code, ask the professor: "你現在用的是什麼 profile？"
-- It should answer "lin-chem-eng"
+- It should answer "chieh-ting-lin"
 
 ### The score seems off
 Specifically argue with the line citations, not the number:

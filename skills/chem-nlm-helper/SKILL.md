@@ -107,7 +107,7 @@ nlm source add --notebook {id} --url {pdf_url}
 
 ## Step 3: Run the 4-question summary
 
-For **each paper**, run a NotebookLM query restricted to that one source. Use these 4 questions (the lin-chem-eng profile may customize wording):
+For **each paper**, run a NotebookLM query restricted to that one source. Use these 4 questions (the chieh-ting-lin profile may customize wording):
 
 ```
 1. 用什麼方法解什麼問題？(具體技術 + 具體挑戰)

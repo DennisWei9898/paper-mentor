@@ -15,7 +15,7 @@ These are **universal** — every profile uses them. The profile only changes th
 ### Q1 — Concrete phenomenon
 > 「你想解決的具體現象是什麼？不是 [field] 那種大方向，而是哪一個**機制 / 行為 / 觀察**還沒被人解釋清楚？」
 
-For `lin-chem-eng`: "不是 perovskite 那種大方向，而是哪一個**物理/材料機制**..."  
+For `chieh-ting-lin`: "不是 perovskite 那種大方向，而是哪一個**物理/材料機制**..."  
 For `cs-default`: "不是 ML 那種大方向，而是哪一個**演算法行為 / 系統限制**..."
 
 **What good answers look like**: A specific anomaly, contradiction, or unexplained pattern. Not "I want to make X better."
@@ -37,7 +37,7 @@ For `cs-default`: "不是 ML 那種大方向，而是哪一個**演算法行為 
 ### Q4 — Evidence chain
 > 「你的**證據鏈**夠不夠？至少要 3 種互相印證的訊號 / 證據 / 觀察。目前有哪些？還缺哪些？」
 
-For `lin-chem-eng`: 3 種 characterization 互相印證 (e.g. SEM + XRD + PL)  
+For `chieh-ting-lin`: 3 種 characterization 互相印證 (e.g. SEM + XRD + PL)  
 For `cs-default`: 3 種 evaluation (e.g. benchmark + ablation + qualitative)
 
 **What good answers look like**: Names of specific techniques and what each tells you.

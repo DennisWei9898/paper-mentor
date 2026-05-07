@@ -2,7 +2,7 @@
 
 > Real excerpts from Prof. Lin's published papers, with annotations showing the writing patterns. Use these to recognize Lin-style writing in your own work.
 
-This is a curated subset of `skills/paper-mentor/profiles/lin-chem-eng/examples/lin_paper_excerpts.md`. Read that file for the full annotated set with style-rule mappings.
+This is a curated subset of `skills/paper-mentor/profiles/chieh-ting-lin/examples/paper_excerpts.md`. Read that file for the full annotated set with style-rule mappings.
 
 ---
 

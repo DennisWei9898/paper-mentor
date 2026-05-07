@@ -1,4 +1,4 @@
-# Introduction Template — lin-chem-eng
+# Introduction Template — chieh-ting-lin
 
 Lin's introductions are 3 sections (3-5 paragraphs total). Tight, evidence-driven, no template openers.
 

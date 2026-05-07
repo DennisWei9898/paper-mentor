@@ -1,4 +1,4 @@
-# Anti-AI Blacklist (lin-chem-eng tuned)
+# Anti-AI Blacklist (chieh-ting-lin tuned)
 
 Words / patterns calibrated against actual frequency in Lin's 4 representative papers. Tiers reflect both AI-correlation strength AND Lin's own usage. **Calibrated 2026-05** by grep against source PDFs — do not edit the count column without re-grep.
 

@@ -9,7 +9,7 @@ It is a small AI helper that acts like a real research advisor. It walks you thr
 It does **not** write the paper for you. It asks you the kind of questions a real advisor would ask, then checks your writing the way a real advisor would check it.
 
 > **Current release (v0.2.0)** ships with **4 advisor profiles**:
-> - 🔴 `lin-chem-eng` (author-anchored, most precise) — chemistry, chemical engineering, materials science
+> - 🔴 `chieh-ting-lin` (author-anchored, most precise) — chemistry, chemical engineering, materials science
 > - 🟡 `social-science-default` (convention-anchored) — sociology, polisci, psychology, economics, anthropology, public policy
 > - 🟡 `humanities-default` (convention-anchored) — literature, history, philosophy, cultural studies, religious studies, art history
 > - 🟡 `cs-default` (convention-anchored) — computer science, software engineering, ML, systems, security, HCI
@@ -90,7 +90,7 @@ paper-mentor/
 │   │   ├── SKILL.md
 │   │   ├── workflow/                   ← 4-phase flow + 3 writing modes
 │   │   └── profiles/
-│   │       └── lin-chem-eng/           ← v0.1 advisor profile (Lin / chem eng)
+│   │       └── chieh-ting-lin/           ← v0.1 advisor profile (Lin / chem eng)
 │   ├── chem-paper-search/              ← finds papers for you
 │   └── chem-nlm-helper/                ← talks to NotebookLM
 ├── tools/                              ← installer helpers
@@ -121,7 +121,7 @@ It is **not** trying to replace your advisor. It is trying to make your real adv
 
 | Version | Profile coverage |
 |---------|-----------------|
-| v0.1.0 (now) | `lin-chem-eng` — chemistry, chemical engineering, materials science |
+| v0.1.0 (now) | `chieh-ting-lin` — chemistry, chemical engineering, materials science |
 | v0.2.0 (now) | + `social-science-default`, `humanities-default`, `cs-default` |
 | v0.3.0 | sub-area specializations (e.g. `cs-systems`, `humanities-history`); more author-anchored profiles |
 | v1.0.0 | Stable release after 5+ student field tests |
@@ -157,7 +157,7 @@ Questions, suggestions, or just want to say hi? I'm always open to chat.
 它**不會**幫你寫論文，而是用真實指導教授會問的問題引導你思考，然後用真實指導教授會用的標準檢查你的稿子。
 
 > **目前版本（v0.2.0）** 內建 **4 個指導教授 profile**：
-> - 🔴 `lin-chem-eng`（作者校準，最精準）——化學、化工、材料
+> - 🔴 `chieh-ting-lin`（作者校準，最精準）——化學、化工、材料
 > - 🟡 `social-science-default`（領域慣例校準）——社會、政治、心理（量化）、經濟、人類學、公共政策
 > - 🟡 `humanities-default`（領域慣例校準）——文學、歷史、哲學、文化研究、宗教、藝術史
 > - 🟡 `cs-default`（領域慣例校準）——資工、軟工、ML、系統、安全、HCI
@@ -237,7 +237,7 @@ paper-mentor/
 │   │   ├── SKILL.md
 │   │   ├── workflow/                   ← 4 階段 + 3 寫作模式
 │   │   └── profiles/
-│   │       └── lin-chem-eng/           ← v0.1 指導教授 profile
+│   │       └── chieh-ting-lin/           ← v0.1 指導教授 profile
 │   ├── chem-paper-search/              ← 幫你找論文
 │   └── chem-nlm-helper/                ← 串 NotebookLM
 ├── tools/                              ← 安裝輔助
@@ -268,7 +268,7 @@ paper-mentor/
 
 | 版本 | Profile 涵蓋 |
 |------|-------------|
-| v0.1.0 | `lin-chem-eng`——化學、化工、材料 |
+| v0.1.0 | `chieh-ting-lin`——化學、化工、材料 |
 | v0.2.0（現在）| 新增 `social-science-default`、`humanities-default`、`cs-default` |
 | v0.3.0 | 子領域客製化（如 `cs-systems`、`humanities-history`），更多 author-anchored profile |
 | v1.0.0 | 經過 5+ 學生實戰測試後穩定釋出 |

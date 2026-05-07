@@ -44,9 +44,9 @@ check "chem-nlm-helper skill installed"     "[ -d $HOME/.claude/skills/chem-nlm-
 echo
 
 echo "Profile:"
-check "lin-chem-eng profile present"        "[ -f $HOME/.claude/skills/paper-mentor/profiles/lin-chem-eng/profile.md ]"
-check "voice.md (9 DNA rules)"              "[ -f $HOME/.claude/skills/paper-mentor/profiles/lin-chem-eng/style-guide/voice.md ]"
-check "rubric.md (scoring)"                 "[ -f $HOME/.claude/skills/paper-mentor/profiles/lin-chem-eng/scoring/rubric.md ]"
+check "chieh-ting-lin profile present"        "[ -f $HOME/.claude/skills/paper-mentor/profiles/chieh-ting-lin/profile.md ]"
+check "voice.md (9 DNA rules)"              "[ -f $HOME/.claude/skills/paper-mentor/profiles/chieh-ting-lin/style-guide/voice.md ]"
+check "rubric.md (scoring)"                 "[ -f $HOME/.claude/skills/paper-mentor/profiles/chieh-ting-lin/scoring/rubric.md ]"
 echo
 
 echo "External tools:"

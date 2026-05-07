@@ -1,4 +1,4 @@
-# Methods Template — lin-chem-eng
+# Methods Template — chieh-ting-lin
 
 Methods (Experimental Section) follows journal convention. Less stylistic creativity here — but the British English + number precision rules still apply.
 

@@ -1,4 +1,4 @@
-# Scoring Rubric — lin-chem-eng (100-point, 6-dimension)
+# Scoring Rubric — chieh-ting-lin (100-point, 6-dimension)
 
 Used by Phase 5. Pre-condition: Phase 4 validation must have run.
 

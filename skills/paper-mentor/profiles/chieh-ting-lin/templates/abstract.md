@@ -1,4 +1,4 @@
-# Abstract Template — lin-chem-eng
+# Abstract Template — chieh-ting-lin
 
 Lin's papers use two distinct abstract styles depending on target venue. Pick based on journal.
 

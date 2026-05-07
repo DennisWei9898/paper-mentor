@@ -12,7 +12,7 @@
 You: 我想做 wide-bandgap perovskite 的 stability，主要是 halide 
      segregation 的問題。我有 in-situ PL 的數據。
 
-Prof: 好，我用 lin-chem-eng 跑你。
+Prof: 好，我用 chieh-ting-lin 跑你。
 
       Q1: 你想解決的具體現象是什麼？wide-bandgap perovskite 
       stability 太大了——你最想理解的是哪一個機制？

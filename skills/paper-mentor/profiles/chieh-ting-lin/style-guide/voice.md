@@ -1,6 +1,6 @@
 # Voice — 9 DNA Rules + 5 Style Layers
 
-The core of the lin-chem-eng profile. Every audit and scoring decision references this file.
+The core of the chieh-ting-lin profile. Every audit and scoring decision references this file.
 
 ---
 

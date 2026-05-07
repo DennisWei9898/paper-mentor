@@ -2,10 +2,21 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.2] — 2026-05-07
+
+### Changed
+- **Renamed profile** `lin-chem-eng` → `chieh-ting-lin` (using Prof. Lin's actual English name).
+- Renamed example files to match: `lin_paper_excerpts.md` → `paper_excerpts.md` (inside profile) and `chieh_ting_lin_excerpts.md` (top-level `examples/`).
+- Updated all references across SKILL.md, workflow files, profile cross-refs, README, docs, examples, and verify scripts.
+
+### Migration
+- If you installed v0.2.1 or earlier: re-run `bash INSTALL.sh` (or `.\INSTALL.ps1` on Windows). It cleanly replaces the old `lin-chem-eng` folder with the new `chieh-ting-lin` folder.
+- Routing still works the same — students still say "我是化工系" and get routed correctly. Only the internal profile name changed.
+
 ## [0.2.1] — 2026-05-07
 
 ### Fixed
-- Corrected Chinese name of Prof. Lin in `profiles/lin-chem-eng/profile.md`: 林志庭 → 林玠廷 (English name "Chieh-Ting Lin" was already correct).
+- Corrected Chinese name of Prof. Lin in `profiles/chieh-ting-lin/profile.md`: 林志庭 → 林玠廷 (English name "Chieh-Ting Lin" was already correct).
 
 ## [0.2.0] — 2026-05-07
 
@@ -23,7 +34,7 @@ All notable changes to this project are documented here.
 - `SKILL.md` description updated to advertise all 4 profiles.
 
 ### Notes
-- The 3 new profiles are **convention-anchored** (calibrated against APA/MLA/Chicago/ACM published genre conventions), not author-anchored like `lin-chem-eng` (which uses 4 of Prof. Lin's papers). This is disclosed at runtime.
+- The 3 new profiles are **convention-anchored** (calibrated against APA/MLA/Chicago/ACM published genre conventions), not author-anchored like `chieh-ting-lin` (which uses 4 of Prof. Lin's papers). This is disclosed at runtime.
 - Sub-area specializations (e.g. `cs-systems`, `humanities-history`) welcome via PR.
 
 ## [0.1.0] — 2026-05-07
@@ -31,7 +42,7 @@ All notable changes to this project are documented here.
 ### Added
 - Initial release.
 - `paper-mentor` skill: universal 4-phase mentor flow (research direction → literature → writing → scoring) with profile system.
-- `lin-chem-eng` profile (v0.1 default): modeled after Prof. Chieh-Ting Lin (NCHU), tuned for chemistry / chemical engineering / materials science.
+- `chieh-ting-lin` profile (v0.1 default): modeled after Prof. Chieh-Ting Lin (NCHU), tuned for chemistry / chemical engineering / materials science.
 - `chem-paper-search` skill: Semantic Scholar + WebSearch paper discovery.
 - `chem-nlm-helper` skill: NotebookLM CLI + MCP integration.
 - Cross-platform installers (`INSTALL.sh` for macOS/Linux, `INSTALL.ps1` for Windows).

@@ -16,7 +16,7 @@ When giving examples, use generic phrasing rather than chem/materials specifics:
 
 ## Universal writing rules (basic)
 
-These are the bare-minimum standards; specific profiles like `lin-chem-eng` add much more.
+These are the bare-minimum standards; specific profiles like `chieh-ting-lin` add much more.
 
 1. **Paragraph structure**: each paragraph has a clear topic sentence + supporting evidence + interpretation + connection to argument
 2. **Evidence specificity**: replace vague claims ("significantly improved") with specific numbers / examples
@@ -43,7 +43,7 @@ Tier mapping is the same Harvard 4-tier (90+ Outstanding, 75+ Very Good, 60+ Acc
 
 Generic mode covers fewer audit layers than a tuned profile. Be transparent:
 
-| Layer | `lin-chem-eng` profile | Generic mode |
+| Layer | `chieh-ting-lin` profile | Generic mode |
 |-------|----------------------|--------------|
 | Layer 1 (structure) | ✅ 4-step diamond + Results 5-block | ✅ topic/evidence/interpretation/transition |
 | Layer 2 (logic) | ✅ DFT-confirms-not-motivates pattern | ⚠️ universal logic only |

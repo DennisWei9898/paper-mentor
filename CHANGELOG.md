@@ -2,6 +2,25 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.0] — 2026-05-07
+
+### Added
+- **Three new profiles** to support more academic departments:
+  - `social-science-default` — sociology, political science, psychology (quantitative), economics, anthropology, public policy. APA + IMRaD conventions.
+  - `humanities-default` — literature, history, philosophy, cultural studies, religious studies, art history. Argumentative essay + Chicago/MLA conventions.
+  - `cs-default` — computer science, software engineering, ML, systems, security, HCI. ACM/IEEE conventions, ablation-driven evaluation.
+- Each profile includes: `profile.md` + `style-guide/{voice,anti-ai,transitions}.md` + `scoring/rubric.md` + 5–6 templates + 3 term-banks + `examples/synthetic_excerpts.md`.
+- Updated `workflow/00_intake.md` with bilingual (zh + en) keyword routing table covering 30+ field synonyms.
+- Per-profile calibration honesty disclosure during onboarding (author-anchored vs convention-anchored).
+
+### Changed
+- Profile system now supports 4 fully-built profiles + 1 generic fallback (was 1 + generic in v0.1.0).
+- `SKILL.md` description updated to advertise all 4 profiles.
+
+### Notes
+- The 3 new profiles are **convention-anchored** (calibrated against APA/MLA/Chicago/ACM published genre conventions), not author-anchored like `lin-chem-eng` (which uses 4 of Prof. Lin's papers). This is disclosed at runtime.
+- Sub-area specializations (e.g. `cs-systems`, `humanities-history`) welcome via PR.
+
 ## [0.1.0] — 2026-05-07
 
 ### Added

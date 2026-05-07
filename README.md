@@ -8,7 +8,12 @@ It is a small AI helper that acts like a real research advisor. It walks you thr
 
 It does **not** write the paper for you. It asks you the kind of questions a real advisor would ask, then checks your writing the way a real advisor would check it.
 
-> **Current release (v0.1.0)** ships with one advisor profile: **`lin-chem-eng`** — modeled after Prof. Chieh-Ting Lin (NCHU Chem Eng), tuned for chemistry / chemical engineering / materials science students. More profiles (CS, social science, humanities) coming in future versions.
+> **Current release (v0.2.0)** ships with **4 advisor profiles**:
+> - 🔴 `lin-chem-eng` (author-anchored, most precise) — chemistry, chemical engineering, materials science
+> - 🟡 `social-science-default` (convention-anchored) — sociology, polisci, psychology, economics, anthropology, public policy
+> - 🟡 `humanities-default` (convention-anchored) — literature, history, philosophy, cultural studies, religious studies, art history
+> - 🟡 `cs-default` (convention-anchored) — computer science, software engineering, ML, systems, security, HCI
+> - ⚪ Generic fallback for everything else
 
 ---
 
@@ -117,8 +122,8 @@ It is **not** trying to replace your advisor. It is trying to make your real adv
 | Version | Profile coverage |
 |---------|-----------------|
 | v0.1.0 (now) | `lin-chem-eng` — chemistry, chemical engineering, materials science |
-| v0.2.0 | `cs-default` — computer science, software engineering |
-| v0.3.0 | `social-science-default`, `humanities-default` |
+| v0.2.0 (now) | + `social-science-default`, `humanities-default`, `cs-default` |
+| v0.3.0 | sub-area specializations (e.g. `cs-systems`, `humanities-history`); more author-anchored profiles |
 | v1.0.0 | Stable release after 5+ student field tests |
 
 ---
@@ -151,7 +156,12 @@ Questions, suggestions, or just want to say hi? I'm always open to chat.
 
 它**不會**幫你寫論文，而是用真實指導教授會問的問題引導你思考，然後用真實指導教授會用的標準檢查你的稿子。
 
-> **目前版本（v0.1.0）** 內建一個指導教授 profile：**`lin-chem-eng`**——以林志庭教授（中興大學化工系）為原型，適合化學 / 化工 / 材料系學生。其他系所（資工、社科、文學）的 profile 將在未來版本推出。
+> **目前版本（v0.2.0）** 內建 **4 個指導教授 profile**：
+> - 🔴 `lin-chem-eng`（作者校準，最精準）——化學、化工、材料
+> - 🟡 `social-science-default`（領域慣例校準）——社會、政治、心理（量化）、經濟、人類學、公共政策
+> - 🟡 `humanities-default`（領域慣例校準）——文學、歷史、哲學、文化研究、宗教、藝術史
+> - 🟡 `cs-default`（領域慣例校準）——資工、軟工、ML、系統、安全、HCI
+> - ⚪ 通用版 fallback 給其他系所
 
 ---
 
@@ -258,9 +268,9 @@ paper-mentor/
 
 | 版本 | Profile 涵蓋 |
 |------|-------------|
-| v0.1.0（現在）| `lin-chem-eng`——化學、化工、材料 |
-| v0.2.0 | `cs-default`——資工、軟體工程 |
-| v0.3.0 | `social-science-default`、`humanities-default` |
+| v0.1.0 | `lin-chem-eng`——化學、化工、材料 |
+| v0.2.0（現在）| 新增 `social-science-default`、`humanities-default`、`cs-default` |
+| v0.3.0 | 子領域客製化（如 `cs-systems`、`humanities-history`），更多 author-anchored profile |
 | v1.0.0 | 經過 5+ 學生實戰測試後穩定釋出 |
 
 ---

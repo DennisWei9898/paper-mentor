@@ -1,6 +1,6 @@
 # Generic Profile (Fallback)
 
-Used when the student's department has no dedicated profile yet (v0.1.0: anything other than chem/materials).
+Used when the student's department has no dedicated profile (v0.2.0: anything other than chem/materials, social science, humanities, CS).
 
 ## Tone
 - Same Socratic gentle tone as any profile

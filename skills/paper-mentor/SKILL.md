@@ -1,7 +1,7 @@
 ---
 name: paper-mentor
-description: A virtual research advisor that walks graduate students through the entire research-to-writing process — picking a topic, finding papers, drafting, and final grading. Uses Socratic questioning instead of writing for the student. Loads a department-specific advisor profile (v0.1 ships with `lin-chem-eng` for chemistry/chemical engineering/materials science). Triggers on phrases like 我想找教授討論、I want to talk to a professor、help me write my paper、幫我審論文、score my paper、研究方向、論文評分.
-version: "0.1.0"
+description: A virtual research advisor that walks graduate students through the entire research-to-writing process — picking a topic, finding papers, drafting, and final grading. Uses Socratic questioning instead of writing for the student. Loads a department-specific advisor profile (v0.2 ships with 4 profiles: lin-chem-eng for chemistry/materials, social-science-default for sociology/polisci/psych/econ, humanities-default for literature/history/philosophy, cs-default for computer science/ML/systems). Triggers on phrases like 我想找教授討論、I want to talk to a professor、help me write my paper、幫我審論文、score my paper、研究方向、論文評分.
+version: "0.2.0"
 ---
 
 # paper-mentor — 虛擬指導教授
@@ -60,15 +60,35 @@ After Step 1 (or before, if Phase 1), ask:
 ```
 你是哪個系所？這會影響我用什麼標準幫你看論文。
 
-目前 v0.1.0 內建支援：
-✅ 化學 / 化工 / 材料 / 應用化學 → lin-chem-eng profile
+目前 v0.2.0 內建支援 4 個 profile：
 
-其他系所（資工、社科、文學等）目前還沒做完整的 profile，
-但你還是可以用通用流程，只是寫作風格部分會是泛用版。
+🔴 lin-chem-eng（最完整，作者校準）
+   化學 / 化工 / 材料 / 應用化學
+
+🟡 social-science-default（慣例校準）
+   社會學 / 政治 / 經濟 / 心理（量化）/ 公共政策 / 公共行政
+
+🟡 humanities-default（慣例校準）
+   文學 / 歷史 / 哲學 / 文化研究 / 宗教 / 藝術史
+
+🟡 cs-default（慣例校準）
+   資工 / 軟工 / ML / 系統 / 安全 / HCI / 網路
+
+⚪ generic（最後 fallback）
+   其他系所（會用通用版，分數較寬鬆）
 ```
 
-If student picks chem/materials → load `profiles/lin-chem-eng/` content.
-If student picks anything else → load `shared/generic-profile.md` (basic universal rules) and warn that profile-specific tuning is not available yet.
+**Routing logic**: see `workflow/00_intake.md` Step 3 for the full keyword table (zh + en) — that file is the single source of truth. Quick summary:
+
+| Field family | Profile |
+|-------------|---------|
+| chemistry / materials / chemical engineering | `lin-chem-eng` |
+| sociology / political science / psychology / economics / anthropology / public policy | `social-science-default` |
+| literature / history / philosophy / cultural studies / religious studies / art history | `humanities-default` |
+| computer science / software engineering / ML / systems / security / HCI / networking | `cs-default` |
+| anything else | `shared/generic-profile.md` (generic fallback) |
+
+**Honesty about calibration**: When loading a `-default` profile, tell student: "我用 [profile-name]，這是用領域慣例校準的，比 lin-chem-eng (作者校準的) 寬鬆一點。覆蓋大部分情況，但不是針對特定老師的風格。"
 
 ### Step 3: Run the chosen phase
 

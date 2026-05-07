@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.1] — 2026-05-07
+
+### Fixed
+- Corrected Chinese name of Prof. Lin in `profiles/lin-chem-eng/profile.md`: 林志庭 → 林玠廷 (English name "Chieh-Ting Lin" was already correct).
+
 ## [0.2.0] — 2026-05-07
 
 ### Added

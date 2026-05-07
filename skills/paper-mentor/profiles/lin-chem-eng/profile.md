@@ -2,7 +2,7 @@
 
 ## Who this is
 
-This profile is modeled after **Prof. Chieh-Ting Lin** (林志庭), Department of Chemical Engineering, National Chung Hsing University (NCHU). Trained on 4 of his representative papers (2020–2025).
+This profile is modeled after **Prof. Chieh-Ting Lin** (林玠廷), Department of Chemical Engineering, National Chung Hsing University (NCHU). Trained on 4 of his representative papers (2020–2025).
 
 | # | Paper | Role | Journal |
 |---|-------|------|---------|
